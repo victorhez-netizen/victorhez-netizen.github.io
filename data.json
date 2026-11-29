@@ -3,10 +3,10 @@
     "provider": "KLOUDPHONE",
     "plan_name": "Cumulus",
     "speed": "25/5",
-    "price": "$23.00",
+    "price": "$23.60",
     "promo_price": "-",
     "promotion": "-",
-    "data": "$276.00",
+    "data": "$283.20",
     "contract": "-",
     "connection": "Fixed",
     "network": "NBN"
@@ -192,6 +192,18 @@
     "network": "OPTICOMM"
   },
   {
+    "provider": "OCEANDIGI",
+    "plan_name": "Basic",
+    "speed": "12/1",
+    "price": "$58.00",
+    "promo_price": "-",
+    "promotion": "-",
+    "data": "$696.00",
+    "contract": "-",
+    "connection": "Fixed",
+    "network": "NBN"
+  },
+  {
     "provider": "CMOBILE",
     "plan_name": "NBN 20/2 - Economy",
     "speed": "25/5",
@@ -271,18 +283,6 @@
     "promo_price": "-",
     "promotion": "-",
     "data": "$708.00",
-    "contract": "-",
-    "connection": "Fixed",
-    "network": "NBN"
-  },
-  {
-    "provider": "8NETWORKS",
-    "plan_name": "Home Fast 25/10",
-    "speed": "25/10",
-    "price": "$59.00",
-    "promo_price": "$8.00",
-    "promotion": "$51.00 off 2mo",
-    "data": "$606.00",
     "contract": "-",
     "connection": "Fixed",
     "network": "NBN"
@@ -420,6 +420,18 @@
     "network": "NBN"
   },
   {
+    "provider": "FRANKSTON INTERNET",
+    "plan_name": "Fixed Wireless 12/1",
+    "speed": "12/1",
+    "price": "$60.00",
+    "promo_price": "-",
+    "promotion": "-",
+    "data": "$720.00",
+    "contract": "-",
+    "connection": "Wireless",
+    "network": "NBN"
+  },
+  {
     "provider": "ESCAPENET",
     "plan_name": "Starter",
     "speed": "12/1",
@@ -433,7 +445,7 @@
   },
   {
     "provider": "FRANKSTON INTERNET",
-    "plan_name": "ENTRY",
+    "plan_name": "Entry",
     "speed": "12/1",
     "price": "$60.00",
     "promo_price": "-",
@@ -468,18 +480,6 @@
     "network": "NBN"
   },
   {
-    "provider": "FRANKSTON INTERNET",
-    "plan_name": "Fixed Wireless 12/1",
-    "speed": "12/1",
-    "price": "$60.00",
-    "promo_price": "-",
-    "promotion": "-",
-    "data": "$720.00",
-    "contract": "-",
-    "connection": "Wireless",
-    "network": "NBN"
-  },
-  {
     "provider": "CARBON COMMS",
     "plan_name": "ABB Direct Fast 25/10",
     "speed": "25/10",
@@ -487,18 +487,6 @@
     "promo_price": "-",
     "promotion": "-",
     "data": "$744.00",
-    "contract": "-",
-    "connection": "Fixed",
-    "network": "NBN"
-  },
-  {
-    "provider": "VEETEL",
-    "plan_name": "NBN Value",
-    "speed": "12/1",
-    "price": "$62.90",
-    "promo_price": "$45.95",
-    "promotion": "$16.95 off 3mo",
-    "data": "$703.95",
     "contract": "-",
     "connection": "Fixed",
     "network": "NBN"
@@ -720,18 +708,6 @@
     "network": "NBN"
   },
   {
-    "provider": "SWOOP",
-    "plan_name": "Swoop Fixed Wireless 30/10",
-    "speed": "30/10",
-    "price": "$69.00",
-    "promo_price": "$54.00",
-    "promotion": "$15.00 off 6mo",
-    "data": "$738.00",
-    "contract": "-",
-    "connection": "Wireless",
-    "network": "NBN"
-  },
-  {
     "provider": "CMOBILE",
     "plan_name": "NBN 25/10 - Basic",
     "speed": "25/10",
@@ -794,7 +770,7 @@
   {
     "provider": "SWOOP",
     "plan_name": "nbn\u00c2\u00ae 25",
-    "speed": "25/5",
+    "speed": "25/10",
     "price": "$69.00",
     "promo_price": "$54.00",
     "promotion": "$15.00 off 6mo",
@@ -850,6 +826,18 @@
     "contract": "-",
     "connection": "Fixed",
     "network": "OPTICOMM"
+  },
+  {
+    "provider": "SWOOP",
+    "plan_name": "Swoop Fixed Wireless 30/10",
+    "speed": "30/10",
+    "price": "$69.00",
+    "promo_price": "$54.00",
+    "promotion": "$15.00 off 6mo",
+    "data": "$738.00",
+    "contract": "-",
+    "connection": "Wireless",
+    "network": "NBN"
   },
   {
     "provider": "URL NETWORKS",
@@ -973,7 +961,19 @@
   },
   {
     "provider": "FRANKSTON INTERNET",
-    "plan_name": "NORMAL",
+    "plan_name": "Fixed Wireless 25/5",
+    "speed": "25/5",
+    "price": "$70.00",
+    "promo_price": "-",
+    "promotion": "-",
+    "data": "$840.00",
+    "contract": "-",
+    "connection": "Wireless",
+    "network": "NBN"
+  },
+  {
+    "provider": "FRANKSTON INTERNET",
+    "plan_name": "Normal",
     "speed": "25/5",
     "price": "$70.00",
     "promo_price": "-",
@@ -1046,18 +1046,6 @@
   {
     "provider": "MULTIWAVE CONNECT",
     "plan_name": "nbn FW 25/5",
-    "speed": "25/5",
-    "price": "$70.00",
-    "promo_price": "-",
-    "promotion": "-",
-    "data": "$840.00",
-    "contract": "-",
-    "connection": "Wireless",
-    "network": "NBN"
-  },
-  {
-    "provider": "FRANKSTON INTERNET",
-    "plan_name": "Fixed Wireless 25/5",
     "speed": "25/5",
     "price": "$70.00",
     "promo_price": "-",
@@ -1201,7 +1189,7 @@
   },
   {
     "provider": "ACTIV8ME",
-    "plan_name": "Fixed Wireless Standard 25",
+    "plan_name": "Standard 25",
     "speed": "25/5",
     "price": "$74.95",
     "promo_price": "$44.95",
@@ -1344,30 +1332,6 @@
     "network": "OPTICOMM"
   },
   {
-    "provider": "MOCS INTERNET",
-    "plan_name": "NBN Bronze",
-    "speed": "25/5",
-    "price": "$75.00",
-    "promo_price": "-",
-    "promotion": "-",
-    "data": "$900.00",
-    "contract": "-",
-    "connection": "Fixed",
-    "network": "NBN"
-  },
-  {
-    "provider": "MOCS INTERNET",
-    "plan_name": "Bronze",
-    "speed": "25/5",
-    "price": "$75.00",
-    "promo_price": "-",
-    "promotion": "-",
-    "data": "$900.00",
-    "contract": "-",
-    "connection": "Fixed",
-    "network": "OPTICOMM"
-  },
-  {
     "provider": "EHW TECHNOLOGY",
     "plan_name": "Residential Basic",
     "speed": "25/5",
@@ -1498,18 +1462,6 @@
     "contract": "-",
     "connection": "Fixed",
     "network": "OPTICOMM"
-  },
-  {
-    "provider": "SWOOP",
-    "plan_name": "Swoop Fixed Wireless 70/20",
-    "speed": "70/20",
-    "price": "$79.00",
-    "promo_price": "$64.00",
-    "promotion": "$15.00 off 6mo",
-    "data": "$858.00",
-    "contract": "-",
-    "connection": "Wireless",
-    "network": "NBN"
   },
   {
     "provider": "AQUA MOBILE",
@@ -1704,6 +1656,18 @@
     "network": "OPTICOMM"
   },
   {
+    "provider": "SWOOP",
+    "plan_name": "Swoop Fixed Wireless 70/20",
+    "speed": "70/20",
+    "price": "$79.00",
+    "promo_price": "$64.00",
+    "promotion": "$15.00 off 6mo",
+    "data": "$858.00",
+    "contract": "-",
+    "connection": "Wireless",
+    "network": "NBN"
+  },
+  {
     "provider": "URL NETWORKS",
     "plan_name": "OC 50B",
     "speed": "50/20",
@@ -1818,7 +1782,7 @@
     "price": "$79.95",
     "promo_price": "-",
     "promotion": "-",
-    "data": "$1039.35",
+    "data": "$959.40",
     "contract": "-",
     "connection": "Fixed",
     "network": "NBN"
@@ -1896,6 +1860,18 @@
     "network": "NBN"
   },
   {
+    "provider": "FRANKSTON INTERNET",
+    "plan_name": "Fixed Wireless 50/20",
+    "speed": "50/20",
+    "price": "$80.00",
+    "promo_price": "-",
+    "promotion": "-",
+    "data": "$960.00",
+    "contract": "-",
+    "connection": "Wireless",
+    "network": "NBN"
+  },
+  {
     "provider": "CLICK ACCESS",
     "plan_name": "home fast 25/10",
     "speed": "25/10",
@@ -1933,7 +1909,7 @@
   },
   {
     "provider": "FRANKSTON INTERNET",
-    "plan_name": "STANDARD",
+    "plan_name": "Standard",
     "speed": "50/20",
     "price": "$80.00",
     "promo_price": "-",
@@ -1954,6 +1930,30 @@
     "contract": "-",
     "connection": "Fixed",
     "network": "OPTICOMM"
+  },
+  {
+    "provider": "IPRIMUS - 1300 FIBRE 1",
+    "plan_name": "Fixed Wireless Standard",
+    "speed": "25/5",
+    "price": "$80.00",
+    "promo_price": "-",
+    "promotion": "-",
+    "data": "$960.00",
+    "contract": "-",
+    "connection": "Wireless",
+    "network": "NBN"
+  },
+  {
+    "provider": "IPRIMUS - 1300 FIBRE 1",
+    "plan_name": "nbn\u00c2\u00ae Standard",
+    "speed": "25/10",
+    "price": "$80.00",
+    "promo_price": "-",
+    "promotion": "-",
+    "data": "$960.00",
+    "contract": "-",
+    "connection": "Fixed",
+    "network": "NBN"
   },
   {
     "provider": "MATE",
@@ -1992,6 +1992,18 @@
     "network": "NBN"
   },
   {
+    "provider": "MOCS INTERNET",
+    "plan_name": "NBN Bronze",
+    "speed": "25/5",
+    "price": "$80.00",
+    "promo_price": "-",
+    "promotion": "-",
+    "data": "$960.00",
+    "contract": "-",
+    "connection": "Fixed",
+    "network": "NBN"
+  },
+  {
     "provider": "NATAN",
     "plan_name": "The 25/10",
     "speed": "25/10",
@@ -2004,16 +2016,16 @@
     "network": "NBN"
   },
   {
-    "provider": "FRANKSTON INTERNET",
-    "plan_name": "Fixed Wireless 50/20",
-    "speed": "50/20",
+    "provider": "MOCS INTERNET",
+    "plan_name": "Bronze",
+    "speed": "25/5",
     "price": "$80.00",
     "promo_price": "-",
     "promotion": "-",
     "data": "$960.00",
     "contract": "-",
-    "connection": "Wireless",
-    "network": "NBN"
+    "connection": "Fixed",
+    "network": "OPTICOMM"
   },
   {
     "provider": "IPRIMUS - 1300 FIBRE 1",
@@ -2713,7 +2725,7 @@
   },
   {
     "provider": "QUOKKA NET",
-    "plan_name": "nbn Home Fast (500/50)",
+    "plan_name": "nbn Home Fast 500/50",
     "speed": "500/50",
     "price": "$85.00",
     "promo_price": "$74.00",
@@ -2725,7 +2737,7 @@
   },
   {
     "provider": "QUOKKA NET",
-    "plan_name": "nbn Home Fast (100/20)",
+    "plan_name": "nbn Home Fast 100/20",
     "speed": "100/20",
     "price": "$85.00",
     "promo_price": "$74.00",
@@ -2810,7 +2822,7 @@
   {
     "provider": "PEAK CONNECT",
     "plan_name": "Peak Standard",
-    "speed": "25/10",
+    "speed": "25/5",
     "price": "$85.00",
     "promo_price": "-",
     "promotion": "-",
@@ -2830,30 +2842,6 @@
     "contract": "-",
     "connection": "Fixed",
     "network": "NBN"
-  },
-  {
-    "provider": "MOCS INTERNET",
-    "plan_name": "NBN Silver",
-    "speed": "50/20",
-    "price": "$85.00",
-    "promo_price": "-",
-    "promotion": "-",
-    "data": "$1020.00",
-    "contract": "-",
-    "connection": "Fixed",
-    "network": "NBN"
-  },
-  {
-    "provider": "MOCS INTERNET",
-    "plan_name": "Silver",
-    "speed": "50/20",
-    "price": "$85.00",
-    "promo_price": "-",
-    "promotion": "-",
-    "data": "$1020.00",
-    "contract": "-",
-    "connection": "Fixed",
-    "network": "OPTICOMM"
   },
   {
     "provider": "VOIPEX",
@@ -3397,18 +3385,6 @@
   },
   {
     "provider": "TELSTRA",
-    "plan_name": "Basic nbn\u00c2\u00ae Internet Only",
-    "speed": "25/5",
-    "price": "$89.00",
-    "promo_price": "$44.00",
-    "promotion": "$45.00 off 4mo",
-    "data": "$888.00",
-    "contract": "-",
-    "connection": "Fixed",
-    "network": "NBN"
-  },
-  {
-    "provider": "TELSTRA",
     "plan_name": "Basic nbn\u00c2\u00ae Internet Only Fixed Wireless",
     "speed": "25/5",
     "price": "$89.00",
@@ -3417,6 +3393,18 @@
     "data": "$888.00",
     "contract": "-",
     "connection": "Wireless",
+    "network": "NBN"
+  },
+  {
+    "provider": "TELSTRA",
+    "plan_name": "Basic nbn\u00c2\u00ae Internet Only",
+    "speed": "25/5",
+    "price": "$89.00",
+    "promo_price": "$44.00",
+    "promotion": "$45.00 off 4mo",
+    "data": "$888.00",
+    "contract": "-",
+    "connection": "Fixed",
     "network": "NBN"
   },
   {
@@ -3637,7 +3625,7 @@
   },
   {
     "provider": "MATILDA",
-    "plan_name": "Fixed Wireless",
+    "plan_name": "Fixed Wireless 70/10*",
     "speed": "75/10",
     "price": "$89.95",
     "promo_price": "-",
@@ -3678,7 +3666,7 @@
     "price": "$89.95",
     "promo_price": "-",
     "promotion": "-",
-    "data": "$1169.35",
+    "data": "$1079.40",
     "contract": "-",
     "connection": "Fixed",
     "network": "NBN"
@@ -3804,6 +3792,18 @@
     "network": "OPTICOMM"
   },
   {
+    "provider": "URL NETWORKS",
+    "plan_name": "FW Home Fast",
+    "speed": "250/20",
+    "price": "$90.00",
+    "promo_price": "-",
+    "promotion": "-",
+    "data": "$1080.00",
+    "contract": "1mo",
+    "connection": "Wireless",
+    "network": "NBN"
+  },
+  {
     "provider": "10MATES",
     "plan_name": "Pro 25",
     "speed": "25/10",
@@ -3901,8 +3901,8 @@
   },
   {
     "provider": "VOIPEX",
-    "plan_name": "Personal Standard 100/20",
-    "speed": "100/20",
+    "plan_name": "Personal Standard 75/10",
+    "speed": "75/10",
     "price": "$90.00",
     "promo_price": "$80.00",
     "promotion": "$10.00 off 12mo",
@@ -3972,15 +3972,15 @@
     "network": "NBN"
   },
   {
-    "provider": "URL NETWORKS",
-    "plan_name": "FW Home Fast",
-    "speed": "250/20",
+    "provider": "MOCS INTERNET",
+    "plan_name": "NBN Silver",
+    "speed": "50/20",
     "price": "$90.00",
     "promo_price": "-",
     "promotion": "-",
     "data": "$1080.00",
-    "contract": "1mo",
-    "connection": "Wireless",
+    "contract": "-",
+    "connection": "Fixed",
     "network": "NBN"
   },
   {
@@ -3994,6 +3994,18 @@
     "contract": "-",
     "connection": "Wireless",
     "network": "NBN"
+  },
+  {
+    "provider": "MOCS INTERNET",
+    "plan_name": "Silver",
+    "speed": "50/20",
+    "price": "$90.00",
+    "promo_price": "-",
+    "promotion": "-",
+    "data": "$1080.00",
+    "contract": "-",
+    "connection": "Fixed",
+    "network": "OPTICOMM"
   },
   {
     "provider": "IPRIMUS - 1300 FIBRE 1",
@@ -4356,18 +4368,6 @@
     "network": "OPTICOMM"
   },
   {
-    "provider": "SWOOP",
-    "plan_name": "Swoop Fixed Wireless 120/20",
-    "speed": "120/20",
-    "price": "$94.00",
-    "promo_price": "$74.00",
-    "promotion": "$20.00 off 6mo",
-    "data": "$1008.00",
-    "contract": "-",
-    "connection": "Wireless",
-    "network": "NBN"
-  },
-  {
     "provider": "FANTEL",
     "plan_name": "Connect 75",
     "speed": "75/10",
@@ -4425,6 +4425,18 @@
     "data": "$1008.00",
     "contract": "-",
     "connection": "Fixed",
+    "network": "NBN"
+  },
+  {
+    "provider": "SWOOP",
+    "plan_name": "Swoop Fixed Wireless 120/20",
+    "speed": "120/20",
+    "price": "$94.00",
+    "promo_price": "$74.00",
+    "promotion": "$20.00 off 6mo",
+    "data": "$1008.00",
+    "contract": "-",
+    "connection": "Wireless",
     "network": "NBN"
   },
   {
@@ -5382,7 +5394,7 @@
     "price": "$95.95",
     "promo_price": "-",
     "promotion": "-",
-    "data": "$1247.35",
+    "data": "$1151.40",
     "contract": "-",
     "connection": "Wireless",
     "network": "NBN"
@@ -5473,18 +5485,6 @@
   },
   {
     "provider": "TELSTRA",
-    "plan_name": "Basic nbn\u00c2\u00ae",
-    "speed": "25/5",
-    "price": "$97.00",
-    "promo_price": "$48.00",
-    "promotion": "$49.00 off 4mo",
-    "data": "$968.00",
-    "contract": "-",
-    "connection": "Fixed",
-    "network": "NBN"
-  },
-  {
-    "provider": "TELSTRA",
     "plan_name": "Basic nbn\u00c2\u00ae Fixed Wireless",
     "speed": "25/5",
     "price": "$97.00",
@@ -5493,6 +5493,18 @@
     "data": "$968.00",
     "contract": "-",
     "connection": "Wireless",
+    "network": "NBN"
+  },
+  {
+    "provider": "TELSTRA",
+    "plan_name": "Basic nbn\u00c2\u00ae",
+    "speed": "25/5",
+    "price": "$97.00",
+    "promo_price": "$48.00",
+    "promotion": "$49.00 off 4mo",
+    "data": "$968.00",
+    "contract": "-",
+    "connection": "Fixed",
     "network": "NBN"
   },
   {
@@ -5628,6 +5640,18 @@
     "network": "OPTICOMM"
   },
   {
+    "provider": "URL NETWORKS",
+    "plan_name": "FW Home Superfast",
+    "speed": "400/40",
+    "price": "$99.00",
+    "promo_price": "-",
+    "promotion": "-",
+    "data": "$1188.00",
+    "contract": "1mo",
+    "connection": "Wireless",
+    "network": "NBN"
+  },
+  {
     "provider": "AQUA MOBILE",
     "plan_name": "Standard Plus",
     "speed": "50/20",
@@ -5701,7 +5725,7 @@
   },
   {
     "provider": "FRANKSTON INTERNET",
-    "plan_name": "PREMIUM",
+    "plan_name": "Premium",
     "speed": "100/40",
     "price": "$99.00",
     "promo_price": "-",
@@ -5845,6 +5869,18 @@
   },
   {
     "provider": "TELSTRA",
+    "plan_name": "Essential nbn\u00c2\u00ae Internet Only Fixed Wireless",
+    "speed": "100/20",
+    "price": "$99.00",
+    "promo_price": "$49.00",
+    "promotion": "$50.00 off 4mo",
+    "data": "$988.00",
+    "contract": "-",
+    "connection": "Wireless",
+    "network": "NBN"
+  },
+  {
+    "provider": "TELSTRA",
     "plan_name": "Essential nbn\u00c2\u00ae Internet Only",
     "speed": "50/20",
     "price": "$99.00",
@@ -5857,8 +5893,8 @@
   },
   {
     "provider": "TELSTRA",
-    "plan_name": "Essential nbn\u00c2\u00ae Internet Only Fixed Wireless",
-    "speed": "100/20",
+    "plan_name": "Premium nbn\u00c2\u00ae Internet Only Fixed Wireless",
+    "speed": "250/20",
     "price": "$99.00",
     "promo_price": "$49.00",
     "promotion": "$50.00 off 4mo",
@@ -5889,18 +5925,6 @@
     "data": "$988.00",
     "contract": "-",
     "connection": "Fixed",
-    "network": "NBN"
-  },
-  {
-    "provider": "TELSTRA",
-    "plan_name": "Premium nbn\u00c2\u00ae Internet Only Fixed Wireless",
-    "speed": "250/20",
-    "price": "$99.00",
-    "promo_price": "$49.00",
-    "promotion": "$50.00 off 4mo",
-    "data": "$988.00",
-    "contract": "-",
-    "connection": "Wireless",
     "network": "NBN"
   },
   {
@@ -6049,6 +6073,18 @@
   },
   {
     "provider": "SUPERLOOP",
+    "plan_name": "Family",
+    "speed": "100/20",
+    "price": "$99.00",
+    "promo_price": "$69.00",
+    "promotion": "$30.00 off 6mo",
+    "data": "$1008.00",
+    "contract": "-",
+    "connection": "Fixed",
+    "network": "OPTICOMM"
+  },
+  {
+    "provider": "SUPERLOOP",
     "plan_name": "Family Max",
     "speed": "500/50",
     "price": "$99.00",
@@ -6082,18 +6118,6 @@
     "contract": "-",
     "connection": "Fixed",
     "network": "OPTICOMM"
-  },
-  {
-    "provider": "URL NETWORKS",
-    "plan_name": "FW Home Superfast",
-    "speed": "400/40",
-    "price": "$99.00",
-    "promo_price": "-",
-    "promotion": "-",
-    "data": "$1188.00",
-    "contract": "1mo",
-    "connection": "Wireless",
-    "network": "NBN"
   },
   {
     "provider": "URL NETWORKS",
@@ -6206,7 +6230,7 @@
   {
     "provider": "AUSSIE BROADBAND",
     "plan_name": "Fixed Wireless Fast",
-    "speed": "250/25",
+    "speed": "250/20",
     "price": "$99.00",
     "promo_price": "$69.00",
     "promotion": "$30.00 off 6mo",
@@ -6242,7 +6266,7 @@
   {
     "provider": "AUSSIE BROADBAND",
     "plan_name": "Fixed Wireless Fast (Business)B",
-    "speed": "250/25",
+    "speed": "250/20",
     "price": "$99.00",
     "promo_price": "$69.00",
     "promotion": "$30.00 off 6mo",
@@ -6262,6 +6286,18 @@
     "contract": "-",
     "connection": "Fixed",
     "network": "OPTICOMM"
+  },
+  {
+    "provider": "MOCS INTERNET",
+    "plan_name": "NBN 500/50",
+    "speed": "500/50",
+    "price": "$99.00",
+    "promo_price": "-",
+    "promotion": "-",
+    "data": "$1188.00",
+    "contract": "-",
+    "connection": "Fixed",
+    "network": "NBN"
   },
   {
     "provider": "NATAN",
@@ -6314,7 +6350,7 @@
   {
     "provider": "PENTANET",
     "plan_name": "PulseB",
-    "speed": "80/20",
+    "speed": "100/20",
     "price": "$99.00",
     "promo_price": "$79.00",
     "promotion": "$20.00 off 12mo",
@@ -6474,7 +6510,7 @@
     "price": "$99.95",
     "promo_price": "-",
     "promotion": "-",
-    "data": "$1299.35",
+    "data": "$1199.40",
     "contract": "-",
     "connection": "Fixed",
     "network": "NBN"
@@ -6499,7 +6535,7 @@
     "promo_price": "-",
     "promotion": "-",
     "data": "$1419.40",
-    "contract": "-",
+    "contract": "24mo",
     "connection": "Wireless",
     "network": "NBN"
   },
@@ -6532,9 +6568,9 @@
     "plan_name": "Alto",
     "speed": "50/20",
     "price": "$99.99",
-    "promo_price": "$75.00",
-    "promotion": "$24.99",
-    "data": "$900.00",
+    "promo_price": "-",
+    "promotion": "-",
+    "data": "$1199.88",
     "contract": "-",
     "connection": "Fixed",
     "network": "NBN"
@@ -7068,18 +7104,6 @@
     "network": "NBN"
   },
   {
-    "provider": "SUPERLOOP",
-    "plan_name": "Megaspeed",
-    "speed": "750/50",
-    "price": "$104.00",
-    "promo_price": "$89.00",
-    "promotion": "$15.00 off 6mo",
-    "data": "$1158.00",
-    "contract": "-",
-    "connection": "Fixed",
-    "network": "NBN"
-  },
-  {
     "provider": "SWOOP",
     "plan_name": "nbn\u00c2\u00ae 100/40",
     "speed": "100/40",
@@ -7270,6 +7294,18 @@
     "contract": "-",
     "connection": "Fixed",
     "network": "OPTICOMM"
+  },
+  {
+    "provider": "LAUNTEL",
+    "plan_name": "Basic",
+    "speed": "50/20",
+    "price": "$105.00",
+    "promo_price": "$85.50",
+    "promotion": "$19.50",
+    "data": "$1026.00",
+    "contract": "-",
+    "connection": "Fixed",
+    "network": "NBN"
   },
   {
     "provider": "LIZZY INTERNET",
@@ -7524,18 +7560,6 @@
     "network": "NBN"
   },
   {
-    "provider": "LAUNTEL",
-    "plan_name": "Basic",
-    "speed": "50/20",
-    "price": "$106.46",
-    "promo_price": "$86.69",
-    "promotion": "$19.77",
-    "data": "$1040.28",
-    "contract": "-",
-    "connection": "Fixed",
-    "network": "NBN"
-  },
-  {
     "provider": "IPRIMUS - 1300 FIBRE 1",
     "plan_name": "nbn\u00c2\u00ae Home Superfast",
     "speed": "750/50",
@@ -7618,6 +7642,18 @@
     "contract": "-",
     "connection": "Fixed",
     "network": "OPTICOMM"
+  },
+  {
+    "provider": "LAUNTEL",
+    "plan_name": "Fast",
+    "speed": "500/50",
+    "price": "$108.00",
+    "promo_price": "$85.50",
+    "promotion": "$22.50",
+    "data": "$1026.00",
+    "contract": "-",
+    "connection": "Fixed",
+    "network": "NBN"
   },
   {
     "provider": "LEAPTEL",
@@ -7885,6 +7921,18 @@
   },
   {
     "provider": "FANTEL",
+    "plan_name": "Boost 250",
+    "speed": "250/20",
+    "price": "$109.00",
+    "promo_price": "-",
+    "promotion": "-",
+    "data": "$1308.00",
+    "contract": "-",
+    "connection": "Wireless",
+    "network": "NBN"
+  },
+  {
+    "provider": "FANTEL",
     "plan_name": "Creator 100",
     "speed": "100/40",
     "price": "$109.00",
@@ -7905,18 +7953,6 @@
     "data": "$1248.00",
     "contract": "-",
     "connection": "Fixed",
-    "network": "NBN"
-  },
-  {
-    "provider": "FANTEL",
-    "plan_name": "Boost 250",
-    "speed": "250/20",
-    "price": "$109.00",
-    "promo_price": "-",
-    "promotion": "-",
-    "data": "$1308.00",
-    "contract": "-",
-    "connection": "Wireless",
     "network": "NBN"
   },
   {
@@ -7993,12 +8029,12 @@
   },
   {
     "provider": "SUPERLOOP",
-    "plan_name": "Lightspeed",
-    "speed": "1000/100",
+    "plan_name": "Megaspeed",
+    "speed": "750/50",
     "price": "$109.00",
-    "promo_price": "$85.00",
-    "promotion": "$24.00 off 6mo",
-    "data": "$1164.00",
+    "promo_price": "$84.00",
+    "promotion": "$25.00 off 6mo",
+    "data": "$1158.00",
     "contract": "-",
     "connection": "Fixed",
     "network": "NBN"
@@ -8174,7 +8210,7 @@
   {
     "provider": "PENTANET",
     "plan_name": "PowerB",
-    "speed": "120/20",
+    "speed": "100/20",
     "price": "$109.00",
     "promo_price": "$89.00",
     "promotion": "$20.00 off 12mo",
@@ -8191,18 +8227,6 @@
     "promo_price": "$72.00",
     "promotion": "$37.00 off 6mo",
     "data": "$1086.00",
-    "contract": "-",
-    "connection": "Fixed",
-    "network": "NBN"
-  },
-  {
-    "provider": "LAUNTEL",
-    "plan_name": "Fast",
-    "speed": "500/50",
-    "price": "$109.50",
-    "promo_price": "$86.69",
-    "promotion": "$22.81",
-    "data": "$1040.28",
     "contract": "-",
     "connection": "Fixed",
     "network": "NBN"
@@ -8298,7 +8322,7 @@
     "price": "$109.95",
     "promo_price": "-",
     "promotion": "-",
-    "data": "$1429.35",
+    "data": "$1319.40",
     "contract": "-",
     "connection": "Fixed",
     "network": "NBN"
@@ -8761,6 +8785,18 @@
   },
   {
     "provider": "TELSTRA",
+    "plan_name": "Essential nbn\u00c2\u00ae Fixed Wireless",
+    "speed": "100/20",
+    "price": "$113.00",
+    "promo_price": "$56.00",
+    "promotion": "$57.00 off 4mo",
+    "data": "$1128.00",
+    "contract": "-",
+    "connection": "Wireless",
+    "network": "NBN"
+  },
+  {
+    "provider": "TELSTRA",
     "plan_name": "Essential nbn\u00c2\u00ae",
     "speed": "50/20",
     "price": "$113.00",
@@ -8773,8 +8809,8 @@
   },
   {
     "provider": "TELSTRA",
-    "plan_name": "Essential nbn\u00c2\u00ae Fixed Wireless",
-    "speed": "100/20",
+    "plan_name": "Premium nbn\u00c2\u00ae Fixed Wireless",
+    "speed": "250/20",
     "price": "$113.00",
     "promo_price": "$56.00",
     "promotion": "$57.00 off 4mo",
@@ -8805,18 +8841,6 @@
     "data": "$1128.00",
     "contract": "-",
     "connection": "Fixed",
-    "network": "NBN"
-  },
-  {
-    "provider": "TELSTRA",
-    "plan_name": "Premium nbn\u00c2\u00ae Fixed Wireless",
-    "speed": "250/20",
-    "price": "$113.00",
-    "promo_price": "$56.00",
-    "promotion": "$57.00 off 4mo",
-    "data": "$1128.00",
-    "contract": "-",
-    "connection": "Wireless",
     "network": "NBN"
   },
   {
@@ -8959,6 +8983,18 @@
     "promo_price": "$94.00",
     "promotion": "$20.00 off 12mo",
     "data": "$1128.00",
+    "contract": "-",
+    "connection": "Fixed",
+    "network": "NBN"
+  },
+  {
+    "provider": "SUPERLOOP",
+    "plan_name": "Lightspeed",
+    "speed": "1000/100",
+    "price": "$114.00",
+    "promo_price": "$89.00",
+    "promotion": "$25.00 off 6mo",
+    "data": "$1218.00",
     "contract": "-",
     "connection": "Fixed",
     "network": "NBN"
@@ -9278,7 +9314,7 @@
   {
     "provider": "STEELE TECHNOLOGY",
     "plan_name": "NBN Fixed Wireless Fast",
-    "speed": "250/20",
+    "speed": "250/30",
     "price": "$115.00",
     "promo_price": "-",
     "promotion": "-",
@@ -9480,18 +9516,6 @@
     "network": "OPTICOMM"
   },
   {
-    "provider": "SWOOP",
-    "plan_name": "Swoop Fixed Wireless 250/100",
-    "speed": "250/100",
-    "price": "$119.00",
-    "promo_price": "$94.00",
-    "promotion": "$25.00 off 6mo",
-    "data": "$1278.00",
-    "contract": "-",
-    "connection": "Wireless",
-    "network": "NBN"
-  },
-  {
     "provider": "AUS INTERNET",
     "plan_name": "Superfast",
     "speed": "750/50",
@@ -9573,30 +9597,6 @@
     "data": "$1428.00",
     "contract": "-",
     "connection": "Fixed",
-    "network": "NBN"
-  },
-  {
-    "provider": "PENTANET",
-    "plan_name": "Elite",
-    "speed": "750/50",
-    "price": "$119.00",
-    "promo_price": "$94.00",
-    "promotion": "$25.00 off 9mo",
-    "data": "$1203.00",
-    "contract": "-",
-    "connection": "Fixed",
-    "network": "NBN"
-  },
-  {
-    "provider": "HYPERCONNECT",
-    "plan_name": "Fixed Wireless 400 Superfast",
-    "speed": "400/40",
-    "price": "$119.00",
-    "promo_price": "-",
-    "promotion": "-",
-    "data": "$1428.00",
-    "contract": "-",
-    "connection": "Wireless",
     "network": "NBN"
   }
 ]
